@@ -1,0 +1,761 @@
+.body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;   
+}
+.haut {
+    display: flex;
+    /*position: fixed;*/
+}
+
+.fa-bars {
+    font-size: 160%;
+    color: black;
+    margin-left: 30%;
+}
+
+.logobi {
+    display: flex;
+    gap: 3px;
+    
+}
+
+.fa-youtube {
+    color: red;
+    margin-left: 35%;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.you {
+    font-size: 20px;
+    margin-top: 6%;
+    cursor: pointer;
+}
+
+.barre {
+    width: 500px;
+    border-radius: 30px;
+    height: 18px;
+    background-color: white;
+    cursor: pointer;
+    margin-left: 15%;
+    border-top-right-radius: 1px;
+    border-bottom-right-radius: 1px;
+}
+
+.barre input {
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    font-size: 18px;
+    outline: none;
+}
+
+.loupe {
+    width: 40px;
+    height: 36px;
+    margin-right: -1%;
+    border-radius: 30px;
+    border-top-left-radius: 1px;
+    border-bottom-left-radius: 1px;
+    background-color: rgb(231, 230, 230);
+    cursor: pointer;
+    border-color: gainsboro;
+}
+
+.loupe i {
+    font-size: 100%;
+    cursor: pointer;
+}
+
+.fa-microphone {
+    font-size: 25px;
+    margin-left: 3%;
+    cursor: pointer;
+}
+
+.creer {
+    margin-left: 3%;
+    border-radius: 20px;
+    background-color: rgb(225, 224, 224);
+    border: none;
+    text-align: justify;
+    font-size: 18px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.clo i {
+    font-size: 30px;
+    margin-left: 65%;
+    cursor: pointer;
+}
+
+.fa-circle-user {
+    font-size: 30px;
+    color: black;
+    margin-left: 250%;
+    cursor: pointer;
+}
+
+.bouton {
+    margin-top: 2%;
+    margin-left: 10%;
+    gap: 15px;
+    display: flex;
+    width: 100%;
+    height: 35px;
+}
+
+.t {
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+    border: none;
+}
+
+.mus {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+.ser {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+.jeux {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    height: 100%;
+}
+
+.direct {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    height: 100%;
+}
+
+.mi {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+.act {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+.anim {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    height: 100%;
+}
+
+.actu {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+.new {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+.plusbi {
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    width: 30px;
+    background-color: rgb(203, 202, 202);
+}
+
+.acc {
+    margin-top: -2%;
+}
+
+.acc i {
+    margin-left: 12px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.shor {
+    margin-top: 3%;
+}
+
+.shor i {
+    margin-left: 12px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.abo {
+    margin-top: 3%;
+}
+
+.abo i {
+    margin-left: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.use {
+    margin-top: 3%;
+}
+
+.use i {
+    margin-left: 1%;
+    cursor: pointer;
+}
+
+.use span {
+    margin-top: 1%;
+    margin-left: 1%;
+}
+
+#vd1 {
+    display: flex;
+    width: 500px;
+    height: 330px;
+    margin-left: 10%;
+    gap: 3px;
+    margin-top: -17%;
+}
+
+.vid1 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.vid1 video {
+    border-radius: 10px;
+}
+
+.vid1 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+
+.vid1 h1 {
+    font-size: 20px;
+    margin-left: 9%;
+    margin-top: -8%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.ti {
+    margin-top: -12%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.vid1 span {
+    margin-left: 9%;
+    color: rgb(161, 160, 160);
+}
+
+.vid2 video {
+    border-radius: 10px;
+}
+
+.vid2 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.vid2 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+
+.vid2 h1 {
+    font-size: 20px;
+    margin-left: 9%;
+    margin-top: -8%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point {
+    margin-top: -9%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.vid2 span {
+    margin-left: 9%;
+    color: rgb(161, 160, 160);
+}
+
+.vid3 video {
+    border-radius: 10px;
+}
+
+.vid3 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.vid3 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+
+.vid3 h1 {
+    font-size: 20px;
+    margin-left: 10%;
+    margin-top: -8%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.par {
+    margin-top: -12%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.vid3 span {
+    margin-left: 10%;
+    color: rgb(161, 160, 160);
+}
+
+#vd2 {
+    display: flex;
+    width: 500px;
+    height: 330px;
+    margin-left: 10%;
+    gap: 3px;
+    margin-top: -1%;
+}
+
+.vidd {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.vidd video {
+    border-radius: 10px;
+}
+
+.vidd i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+.profil img{
+    border-radius: 100px;
+    margin-top: 2%;
+}
+
+.vidd h1 {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -10%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.ti {
+    margin-top: -9%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.vidd span {
+    margin-left: 9%;
+    color: rgb(161, 160, 160);
+}
+
+.vid2 video {
+    border-radius: 10px;
+}
+
+.vidd {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.vidd i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+
+.vidd h1 {
+    font-size: 20px;
+    margin-left: 13%;
+    margin-top: -11%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.po {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.vidd span {
+    margin-left: 13%;
+    color: rgb(161, 160, 160);
+}
+
+.viddd video {
+    border-radius: 10px;
+}
+
+.viddd {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.viddd i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+
+.viddd h1 {
+    font-size: 20px;
+    margin-left: 13%;
+    margin-top: -11%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point2 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.viddd span {
+    margin-left: 13%;
+    color: rgb(161, 160, 160);
+}
+.vidddd video {
+    border-radius: 10px;
+}
+
+.vidddd {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.vidddd i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+
+.vidddd h1 {
+    font-size: 20px;
+    margin-left: 13%;
+    margin-top: -11%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point3 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.vidddd span {
+    margin-left: 13%;
+    color: rgb(161, 160, 160);
+}
+#vd3 {
+    display: flex;
+    width: 500px;
+    height: 330px;
+    margin-left: 10%;
+    gap: 3px;
+    margin-top: -3%;
+}
+
+.video1 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.video1 video {
+    border-radius: 10px;
+}
+
+.video1 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+.prof img{
+    border-radius: 100px;
+    margin-top: 2%;
+}
+
+.video1 h1 {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -11%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point4 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.video1 span {
+    margin-left: 14%;
+    color: rgb(161, 160, 160);
+}
+.video2 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.video2 video {
+    border-radius: 10px;
+    margin-top: 5%;
+}
+
+.video2 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+.prof1 img{
+    border-radius: 100px;
+    margin-top: 2%;
+}
+
+.video2 h1 {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -12%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point5 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.video2 span {
+    margin-left: 14%;
+    color: rgb(161, 160, 160);
+}
+.video3 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.video3 video {
+    border-radius: 10px;
+    margin-top: -1%;
+}
+
+.video3 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+.prof2 img{
+    border-radius: 100px;
+    margin-top: 2%;
+}
+
+.video3 h1 {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -12%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point6 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.video3 span {
+    margin-left: 14%;
+    color: rgb(161, 160, 160);
+}
+#vd4 {
+    display: flex;
+    width: 500px;
+    height: 330px;
+    margin-left: 10%;
+    gap: 3px;
+    margin-top: -3%;
+}
+
+.im1 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.im1 video {
+    border-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.im1 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+.prof img{
+    border-radius: 100px;
+    margin-top: 2%;
+    cursor: pointer;
+}
+
+.im1 h1 {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -11%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point7 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.im1 span {
+    margin-left: 14%;
+    color: rgb(161, 160, 160);
+}
+.im2 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.im2 video {
+    border-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.im2 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+.prof img{
+    border-radius: 100px;
+    margin-top: 2%;
+    cursor: pointer;
+}
+
+.im2 h1 {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -11%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point8 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.im2 span {
+    margin-left: 14%;
+    color: rgb(161, 160, 160);
+}
+.im3 {
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    border: none;
+}
+
+.im3 video {
+    border-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.im3 i {
+    margin-left: -1%;
+    margin-top: 2%;
+}
+.prof img{
+    border-radius: 100px;
+    margin-top: 2%;
+    cursor: pointer;
+}
+
+.im3 h1 {
+    font-size: 20px;
+    margin-left: 40px;
+    margin-top: -11%;
+    font-family: 'Times New Roman', Times, serif;
+    cursor: pointer;
+}
+
+.point9 {
+    margin-top: -11%;
+    cursor: pointer;
+    margin-left: 98%;
+    font-size: 18px;
+}
+
+.im3 span {
+    margin-left: 14%;
+    color: rgb(161, 160, 160);
+}
